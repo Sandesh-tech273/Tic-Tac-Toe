@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tack Toe</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h2 id="heading">TIC TAC TOE</h2>
+    <br>
+    <h3 id="result"></h3>
+    <div class="board">
+        <div onclick="clicked(0)" class="cells"></div>
+        <div onclick="clicked(1)" class="cells"></div>
+        <div onclick="clicked(2)" class="cells"></div>
+        
+        <div onclick="clicked(3)" class="cells"></div>
+        <div onclick="clicked(4)" class="cells"></div>
+        <div onclick="clicked(5)" class="cells"></div>
+
+        <div onclick="clicked(6)" class="cells"></div>
+        <div onclick="clicked(7)" class="cells"></div>
+        <div onclick="clicked(8)" class="cells"></div>
+
+    </div>
+    <br>
+    <button id="refresh" onclick="restart()">Refresh</button>
+
+    <script src="index.js"></script>
+</body>
+</html>
