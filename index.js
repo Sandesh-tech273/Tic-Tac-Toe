@@ -25,7 +25,8 @@ function clicked(cell){
     
 
     if(O_value===0){
-    document.getElementsByClassName("cells")[cell].innerText="O"; //jun box ma click garto tyo cell ma "O" print huncha.
+    document.getElementsByClassName("cells")[cell].innerText="O"; //jun box ma click garyo tyo cell ma "O" print huncha.
+    color(cell,'O');
     count++;
     console.log(count);
     O_value=1;
@@ -36,6 +37,7 @@ function clicked(cell){
 
     else if(X_value===0){
     document.getElementsByClassName("cells")[cell].innerText="X";
+    color(cell);
     X_value=1;
     O_value=0;
     X[X_counter]=cell;
@@ -52,6 +54,7 @@ function clicked(cell){
     if(result1){
         console.log("O won the game.");
         document.getElementById("result").innerText="O won the game";
+        color_result('O');
         finish();
         return;
     }
@@ -69,6 +72,7 @@ function clicked(cell){
     if(result2){
         console.log("X won the game.");
         document.getElementById("result").innerText="X won the game";
+        color_result('X');
         finish();
         return;
     }
@@ -95,6 +99,24 @@ function restart(){
     document.getElementById("result").innerText="";
     gameFinished=false;
 }
+
+function color(cell,char){
+    if(char==='O'){
+    document.getElementsByClassName("cells")[cell].style.color="red"; //jun box ma click garyo tyo cell ma "O" print huncha.
+    }
+    else{
+    document.getElementsByClassName("cells")[cell].style.color="blue"; //jun box ma click garyo tyo cell ma "O" print huncha.
+    }
+}
+
+function color_result(char){
+        if(char==='O'){
+        document.getElementById("result").style.color="red";
+        }
+        else{
+        document.getElementById("result").style.color="blue";
+        }
+    }
 
 
 
